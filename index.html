@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo MFS</title>
+
+    <!-- DaisyUI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <main class="flex justify-center">
+        <div class="mockup-phone">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display text-black grid place-content-center bg-neutral-100">
+                <!-- login form -->
+                <div class="hero bg-base-200 min-h-screen">
+                    <div class="hero-content flex-col ">
+                        <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                            <div class="card-body">
+                                <form>
+                                    <label class="label">Mobile Number</label>
+                                    <input type="number" class="input" placeholder="Your Phone number" id="phone-number" required/>
+                                    <label class="label">PIN</label>
+                                    <input type="number" class="input" placeholder="Your PIN" id="pin-number" required/>
+                                    <div><a class="link link-hover">Forgot PIN?</a></div>
+                                    <button class="btn bg-blue-700 text-white mt-4" id="login-button">Login</button>
+                                </form>
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    
+  <script src="js/login.js"></script>
+</body>
+
+</html>
